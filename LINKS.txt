@@ -1,0 +1,12 @@
+DSAI 5101 - Early Identification of At-Risk Distance Learners (Day-27 OULAD)
+
+Code repository (public):
+https://github.com/abdullahmahmood10/DSAI5101-OULAD-Project
+
+Dataset - Open University Learning Analytics Dataset (OULAD), CC BY 4.0:
+https://archive.ics.uci.edu/dataset/349
+Direct download: https://archive.ics.uci.edu/static/public/349/open+university+learning+analytics+dataset.zip
+Description (Open University): https://research.stem.open.ac.uk/ouanalyse/dataset/
+
+Derived data: Outputs/ (produced by oulad_early_risk_prediction.ipynb).
+Run order: oulad_early_risk_prediction.ipynb, then Model_Exploration.ipynb (see README.md).
